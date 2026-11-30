@@ -364,3 +364,7 @@ These are demonstration assets prepared for portfolio review; they are not repre
 - [Sample 3 — Rakez Performance Command Center](./sample-3-rakez-performance-command-center/)
 - [Documentation and handover](./docs/)
 - [Project report](./docs/REPORT.md)
+
+---
+
+**Ownership certificate:** [ZOP-2026-024](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-024) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
